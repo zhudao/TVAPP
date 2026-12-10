@@ -48,7 +48,7 @@
 | 隆庭KTV | v3.15.53 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/K歌/隆庭KTV3.15.53.2312271744.apk) | 🟢 | 同上都是一个类型的软件，注意如果有让你更新付费切勿相信！ |
 | 时光KTV | v4.15.63 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/K歌/时光KTV4.15.63.2401解锁终身会员.apk) | 🟢 | 同上都是一个类型的软件，注意如果有让你更新付费切勿相信！ |
 | 金调KTV | v20260520 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/K歌/金调KTV_20260520-去引流.apk) | 🟢 | 同上都是一个类型的软件，去除引流版 |
-| 麦动KTV | v2.1.18 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/K歌/麦动-2.1.18.apk) | 🟢 | 开源版的K歌软件，布局和上方类似，不用担心收费弹窗。 |
+| 麦动KTV | v3.0.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/K歌/麦动-3.0.1.apk) | 🟢 | 开源版的K歌软件，布局和上方类似，不用担心收费弹窗。 |
 | 观屿TV（VoyaTV） | v0.5.3 | [下载](/电视直播/观屿TV/README.md) | 🟢 | 安卓6.0及以上，电视/盒子/手机自适应 IPTV 播放器，支持 M3U/M3U8/TXT、EPG 节目单和频道收藏；需自备直播源，提供标准版与 NoLauncher 版。 |
 | 我的电视                | v1.3.9.8    | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/my-tv-0_1.3.9.8.apk) | 🟢    | 无广无购物的电视直播，央视、卫视、地方频道，带直播源库       |
 | OurTV(我们的电视)       | v3.9.5      | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/ourTV_3.9.5.apk) | 🔴    | **开发者收到制裁，已停止转播电视信号**                       |
@@ -67,7 +67,7 @@
 | 你的电视                | v2.4.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/yourtv_v2.4.1.apk) | 🟢    | 包含网页源+IPTV源可切换。注：最新版本需要在远程配置中，找到“仅用于测试直播源”这一行右侧的新增按钮，点击新增，稍等10-30秒，等待大屏提示完成就可以了 |
 | 云影空蒙 | v3.8.4.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/云影空蒙) | 🟢 | 一款简洁的电视直播TV空壳版软件。 |
 | DongYuTvWeb | v2.2.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/DongYuTvWeb) | 🟢 | webview同类型的直播应用软件，节目资源丰富，包括央视、卫视、地方台。新版已更名为**我的电视** |
-| VsTV | v2.8.5 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/VsTV) | 🟢 | VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道 |
+| VsTV | v2.8.6 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/VsTV) | 🟢 | VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道 |
 | IKTV                    | v80.3.0     | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/K歌/IKTV-80.3.0-电视免费k歌.apk) | 🟢    | 最新修复版可用了，切勿更新！如果弹出激活不去管他过几天就又可以用了。 |
 | 小鸡模拟器TV版          | v1.1.8      | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/小鸡模拟器TV版v1.1.8永久去升级.apk) | 🔴    | 永久去升级，专为TV电视机设计，支持上万款经典游戏，亲测可运行；超级玛丽、拳皇97、怪物猎人、口袋妖怪……你的童年回忆全在这里。**目前无法下载新游戏** |
 | 茱元游戏TV              | v2.9.3      | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/茱元游戏TV-2.9.3.apk) | 🟢    | 支持搜索想玩的游戏，下载速度极快，连接手柄就可以轻松畅玩，万款海量游戏终身永久免费玩，让你瞬间回到街机时代的欢乐时光。 |
@@ -119,8 +119,8 @@
 | NewBox | v2.2.4 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/NewBox) | 🟢 | 基于黑壳tvbox魔改，支持多仓，支持手机版。 |
 | 影视魔改 | v6.4.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/影视魔改) | 🟢 | 基于FM魔改，支持手机、电视，支持实时语音字幕翻译 |
 | BT | v0.9.44 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/BT) | 🟢 | 第三方 哔哩哔哩 TV 客户端，面向安卓电视 / 盒子，主打纯净无广告、大屏优化、功能丰富。支持 Android 4.4 及以上系统。 |
-| i短剧 | v1.0.18 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/i短剧) | 🟢 | **i短剧** 是一款面向 **iOS / iPadOS（16.0+）**、**Android（8.0+ / 平板）** 与 **PC 桌面端（macOS / Windows，Rust + Flutter）** 的跨端**播放与阅读框架**。 |
-| 红果TV | v0.16.33 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/红果TV) | 🟢 | 非官方红果短剧电视客户端。支持红果扫码登录收藏记录同步、云端历史续播等等。 |
+| i短剧 | v1.0.19 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/i短剧) | 🟢 | **i短剧** 是一款面向 **iOS / iPadOS（16.0+）**、**Android（8.0+ / 平板）** 与 **PC 桌面端（macOS / Windows，Rust + Flutter）** 的跨端**播放与阅读框架**。 |
+| 红果TV | v0.16.34 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/红果TV) | 🟢 | 非官方红果短剧电视客户端。支持红果扫码登录收藏记录同步、云端历史续播等等。 |
 | ...updating             |             |                                                              |      |                                                              |
 
 ## 接口源 🌟
