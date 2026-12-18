@@ -45,7 +45,7 @@
 | MediaMix(521影视) | v1.4.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/MediaMix(原521影视)/MediaMix(原521影视)电视版-1.4.8.apk) | 🟢 |  | 521是基于蜂蜜版修改的空壳应用，已改名为 `MediaMix` 包含电视版和手机版 |
 | [WebHomeTV](https://github.com/webhtv/webhtv) | v260924 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/WebHomeTV) | 🟢 | 🟢 | 基于FongMi二次开发，在其基础上重点增强了 **WebHome 自定义首页**、**App Native SDK**、**网盘链接检测** 和 **Nostr/TMDB 推荐首页** |
 | PeekPro | v1.5.7 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/PeekPro) | 🟢 |  | 羊佬最新力作，FM二开，颜控必备，支持弹幕。 |
-| NewBox | v2.2.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/NewBox) | 🟢 |  | 基于黑壳tvbox魔改，支持多仓，支持手机版。 |
+| NewBox | v2.3.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/NewBox) | 🟢 |  | 基于黑壳tvbox魔改，支持多仓，支持手机版。 |
 | 影视魔改 | v6.4.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/影视魔改) | 🟢 |  | 基于FM魔改，支持手机、电视，支持实时语音字幕翻译 |
 
 ### 影音播放器
@@ -100,7 +100,7 @@
 | 你的电视 | v2.4.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/yourtv_v2.4.1.apk) | 🟢 | 包含网页源+IPTV源可切换。注：最新版本需要在远程配置中，找到“仅用于测试直播源”这一行右侧的新增按钮，点击新增，稍等10-30秒，等待大屏提示完成就可以了 |
 | 云影空蒙 | v3.8.4.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/云影空蒙) | 🟢 | 一款简洁的电视直播TV空壳版软件。 |
 | DongYuTvWeb | v2.2.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/DongYuTvWeb) | 🟢 | webview同类型的直播应用软件，节目资源丰富，包括央视、卫视、地方台。新版已更名为**我的电视** |
-| VsTV | v2.8.6 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/VsTV) | 🟢 | VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道 |
+| VsTV | v2.8.9 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/VsTV) | 🟢 | VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道 |
 | 纯粹直播TV | v3.0.2 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/纯粹直播) | 🟢 | 专门为电视端打造，又有了全新的体验，整合了目前热门的，如B站、某鱼、虎牙、某抖等7大平台，一个app就可以看多个平台。 |
 | SimpleLiveTV | v1.7.9 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/SimpleLive/TV版1.7.9/SimpleLive-TV-tv_v1.7.9-TV版64位.apk) | 🟢 | 简简单单的看直播，聚合抖音直播、斗鱼直播、虎牙直播和哔哩哔哩直播等 |
 | 直播电视 | v20260329 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/电视直播/zbds_v20260329.apk) | 🟢 | 手机电视通用。软件永久免费使用！普通用户默认显示365天，到期会自动续期。10000+节目源每天定时更新 |
@@ -127,8 +127,8 @@
 | TG音乐台 | v7.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/TG音乐台-TV7.0本地版-游魂网络.apk) | 🟢 | TVBox壳本地版内置10万+音乐/MV资源 |
 | Myyy | v2.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/Myyy_TV端2.0.0.apk) | 🟢 | 电视版的多源音乐播放器 |
 | BT | v0.9.44 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/BT) | 🟢 | 第三方 哔哩哔哩 TV 客户端，面向安卓电视 / 盒子，主打纯净无广告、大屏优化、功能丰富。支持 Android 4.4 及以上系统。 |
-| i短剧 | v1.0.28 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/i短剧) | 🟢 | **i短剧** 是一款面向 **iOS / iPadOS（16.0+）**、**Android（8.0+ / 平板）** 与 **PC 桌面端（macOS / Windows，Rust + Flutter）** 的跨端**播放与阅读框架**。 |
-| 红果TV | v0.16.36 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/红果TV) | 🟢 | 非官方红果短剧电视客户端。支持红果扫码登录收藏记录同步、云端历史续播等等。 |
+| i短剧 | v1.0.36 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/i短剧) | 🟢 | **i短剧** 是一款面向 **iOS / iPadOS（16.0+）**、**Android（8.0+ / 平板）** 与 **PC 桌面端（macOS / Windows，Rust + Flutter）** 的跨端**播放与阅读框架**。 |
+| 红果TV | v0.16.37 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/红果TV) | 🟢 | 非官方红果短剧电视客户端。支持红果扫码登录收藏记录同步、云端历史续播等等。 |
 
 ### 运动健身
 
