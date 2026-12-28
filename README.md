@@ -21,7 +21,7 @@
 | 月光宝盒Max | 20260119 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/月光宝盒/月光宝盒Max0119.apk) | 🟢 |  | MAX版是多仓线路源的，默认是宝盒的站源，可以进入设置更换 |
 | 月光宝盒PLUS | 20250601 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/月光宝盒/月光宝盒PLUS0601.apk) | 🟢 |  | PLUS版本功能较全，支持点播+直播，内置宝盒没宝数据源 |
 | 宝盒TV | 20260926 | [下载](/影视/宝盒TV/README.md) | 🟢 |  | 基于OK影视二开的内置源影视TV |
-| [FongMi影视](https://github.com/FongMi/TV) | v5.9.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/FongMi影视) | 🟢 | 🟡 | 蜂蜜影视，请对照文件夹里版本说明下载 |
+| [FongMi影视](https://github.com/FongMi/TV) | v5.9.9 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/FongMi影视) | 🟢 | 🟡 | 蜂蜜影视，请对照文件夹里版本说明下载 |
 | OK影视 | v5.1.6 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/OK影视/OK影视-电视版-5.1.6.apk) | 🟢 |  | 标准版 [安卓5专版下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/OK影视/安卓5专版) |
 | OK影视Pro | v5.2.1 | [下载](/影视/OK影视/README.md) | 🟢 |  | 多了在线字幕/弹幕搜索、VLC（电视版）、MPV（手机版），以上功能都需要在Pro版的设置点击关于激活看广告激活Pro功能，介意请用标准版 |
 | 欧歌影视 | v6.1.7 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/欧617.apk) | 🟢 |  | 集成多种影视资源的免费电视软件，基于影视仓魔改，内置欧歌源，安装即用 |
@@ -32,7 +32,7 @@
 | 及时雨影视 | v1.0.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/JSYBOX-release-1.0.8.apk) | 🟢 |  | 同小苹果TV作者，在其基础上新增缓存下载功能，对各种源的资源能播即能缓存下载 |
 | 好好看TV版 | v1.2.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/好好看/好好看TV版1.2.1-Android6.0以上.apk) | 🟢 |  | 网飞猫同一系列，纯净无广告。汇集了Netflix、电影、短剧、剧集、动漫、综艺等资源，各大平台资源同步更新，内置多条超清、蓝光、优质等线路，支持投屏、影评等功能 |
 | [小猫影视](https://github.com/waifu-project/movie) | v2.6.0-1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/小猫影视) | 🟢 |  | 小猫影视是一款全平台(Android、Windows、Macos、iOS、Linux)的影视播放器, 支持 VOD/JS 扩展源。 |
-| [Cinetry](https://github.com/gstory0404/Cinetry) | v0.8.6 | [下载](/影视/Cinetry/README.md) | 🟢 |  | Cinetry 是一款专为影音爱好者打造的本地客户端播放器，全平台覆盖 |
+| [Cinetry](https://github.com/gstory0404/Cinetry) | v1.0.0 | [下载](/影视/Cinetry/README.md) | 🟢 |  | Cinetry 是一款专为影音爱好者打造的本地客户端播放器，全平台覆盖 |
 | [uz影视](https://github.com/YYDS678/uzVideo) | v1.6.76 | [下载](/影视/uz影视/README.md) | 🟢 |  | 追剧、直播、无广、投屏、免费。 **iOS & Android & Win & Mac** |
 | [XMBOX](https://github.com/Tosencen/XMBOX) | v3.1.7 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/XMBOX) | 🟢 | 🟢 | 一个操作方便、界面简洁的Android视频播放器盒子，需自行添源，支持TV和手机双平台。 |
 | [猫窝Meow](https://github.com/upchr/meow) | v1.3.8 | [下载](/影视/猫窝Meow/README.md) | 🟢 | 🟢 | 开源跨端影视客户端宿主，手机/电脑/电视/NAS 同源同进度，支持弹幕/直播/片库；TV 端可导入 CatVod/Fongmi/TVBox 源包与 JS/PY 扩展源，需自行导入配置 |
@@ -45,7 +45,7 @@
 | MediaMix(521影视) | v1.4.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/MediaMix(原521影视)/MediaMix(原521影视)电视版-1.4.8.apk) | 🟢 |  | 521是基于蜂蜜版修改的空壳应用，已改名为 `MediaMix` 包含电视版和手机版 |
 | [WebHomeTV](https://github.com/webhtv/webhtv) | v260924 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/WebHomeTV) | 🟢 | 🟢 | 基于FongMi二次开发，在其基础上重点增强了 **WebHome 自定义首页**、**App Native SDK**、**网盘链接检测** 和 **Nostr/TMDB 推荐首页** |
 | PeekPro | v1.5.7 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/PeekPro) | 🟢 |  | 羊佬最新力作，FM二开，颜控必备，支持弹幕。 |
-| NewBox | v2.3.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/NewBox) | 🟢 |  | 基于黑壳tvbox魔改，支持多仓，支持手机版。 |
+| NewBox | v2.3.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/NewBox) | 🟢 |  | 基于黑壳tvbox魔改，支持多仓，支持手机版。 |
 | 影视魔改 | v6.4.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/影视魔改) | 🟢 |  | 基于FM魔改，支持手机、电视，支持实时语音字幕翻译 |
 
 ### 影音播放器
